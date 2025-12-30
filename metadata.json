@@ -1,0 +1,7 @@
+{
+  "name": "Vijay Home Services - Modern Platform",
+  "description": "A premium service marketplace platform inspired by Urban Company, featuring category-based service flows, verified technician profiles, and AI-powered service recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
